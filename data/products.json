@@ -1,0 +1,90 @@
+[
+  {
+    "name": "Classic White Shell",
+    "slug": "classic-white-shell",
+    "description": "Our signature heavyweight cotton T-shirt in crisp white. Designed for a sharp, structured look that lasts.",
+    "price": 35,
+    "discount": 0,
+    "images": [
+      "https://images.unsplash.com/photo-1521572267360-ee0c2909d518?q=80&w=1000&auto=format&fit=crop"
+    ],
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "category": "Men",
+    "stock": 100,
+    "isFeatured": true,
+    "rating": 4.8,
+    "_id": "w7dqgfx66",
+    "createdAt": "2026-04-23T16:32:01.457Z"
+  },
+  {
+    "name": "Midnight Black Oversized",
+    "slug": "midnight-black-oversized",
+    "description": "Ultra-relaxed fit with dropped shoulders. Crafted from premium 300GSM cotton for that perfect drape.",
+    "price": 45,
+    "discount": 10,
+    "images": [
+      "https://images.unsplash.com/photo-1583743814966-8936f5b7be1a?q=80&w=1000&auto=format&fit=crop"
+    ],
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "category": "Oversized",
+    "stock": 50,
+    "isFeatured": true,
+    "rating": 4.9,
+    "_id": "tfnjidn6s",
+    "createdAt": "2026-04-23T16:32:01.457Z"
+  },
+  {
+    "name": "Heather Gray Essential",
+    "slug": "heather-gray-essential",
+    "description": "Versatile and comfortable. The perfect base layer or standalone piece for any modern wardrobe.",
+    "price": 35,
+    "discount": 5,
+    "images": [
+      "https://images.unsplash.com/photo-1521572267360-ee0c2909d518?q=80&w=1000&auto=format&fit=crop"
+    ],
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "category": "Men",
+    "stock": 80,
+    "isFeatured": true,
+    "rating": 4.7,
+    "_id": "1dt1nh5fi",
+    "createdAt": "2026-04-23T16:32:01.457Z"
+  },
+  {
+    "name": "Printed Logo Shell",
+    "slug": "printed-logo-shell",
+    "description": "Featuring our signature 'T-SHELLS' minimal logo. High-density screen print on premium cotton.",
+    "price": 40,
+    "discount": 0,
+    "images": [
+      "https://images.unsplash.com/photo-1554568218-0f1715e72254?q=80&w=1000&auto=format&fit=crop"
+    ],
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "category": "Printed",
+    "stock": 60,
+    "isFeatured": true,
+    "rating": 4.6,
+    "_id": "gjy11mu8p",
+    "createdAt": "2026-04-23T16:32:01.457Z"
+  }
+]

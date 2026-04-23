@@ -1,0 +1,15 @@
+const API_URL = '/api';
+
+export async function apiFetch(endpoint: string, options: RequestInit = {}) {
+  const headers = {
+    'Content-Type': 'application/json',
+    ...options.headers,
+  };
+
+  const response = await fetch(`${API_URL}${endpoint}`, { ...options, headers });
+  const data = await response.json();
+
+  if (!response.ok) throw new Error(data.message || 'Something went wrong');
+
+  return data;
+}
